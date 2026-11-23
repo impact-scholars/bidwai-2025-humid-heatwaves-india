@@ -1,0 +1,55 @@
+version: 1
+
+# Converted from Zenodo record 15126391 (https://zenodo.org/records/15126391).
+project:
+  id: isp-bidwai-2025-humid-heatwaves-india
+  title: "Exploring the Impacts of Humid Heatwaves on Heat-Related Deaths in India (2001–2022)"
+  doi: 10.5281/zenodo.15126391
+  date: 2025-05-12
+  authors:
+  - name:
+      given: "Deepali"
+      family: "Bidwai"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Alind"
+      family: "Jain"
+    affiliations:
+    - "independent researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Puneet Kumar"
+      family: "Kollipara"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Daniel"
+      family: "Hagan"
+    affiliations:
+    - "Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Kenny T. C. Lim Kam"
+      family: "Sian"
+    affiliations:
+    - "School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China"
+    # roles: from the CRediT sheet
+  # keywords: none on the record; take them from the manuscript
+  github: https://github.com/impact-scholars/bidwai-2025-humid-heatwaves-india
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/WbLv1eqZ-zQ?feature=shared
+  - file: "ISP2025-Humid-Mortality-India-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/WbLv1eqZ-zQ?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
