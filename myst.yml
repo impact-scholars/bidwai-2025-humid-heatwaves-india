@@ -31,7 +31,13 @@ project:
       literal: Kenny T. C. Lim Kam Sian
     affiliations:
     - School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China
-  # keywords: none in the manuscript or on the record
+  # Keywords chosen by the editors: the manuscript and the record have none.
+  keywords:
+  - humid heatwaves
+  - wet-bulb temperature
+  - heat-related mortality
+  - India
+  - ERA5
   github: https://github.com/impact-scholars/bidwai-2025-humid-heatwaves-india
   bibliography:
   - bib.bib
