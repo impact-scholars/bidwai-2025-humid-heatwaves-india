@@ -1,52 +1,55 @@
 version: 1
 
-# Converted from Zenodo record 15126391 (https://zenodo.org/records/15126391).
+# Converted from Zenodo record 15126391 (https://zenodo.org/records/15126391): manuscript PDF
+# (with its supplementary figures), figure, CRediT sheet and code.
 project:
   id: isp-bidwai-2025-humid-heatwaves-india
   title: "Exploring the Impacts of Humid Heatwaves on Heat-Related Deaths in India (2001–2022)"
   doi: 10.5281/zenodo.15126391
   date: 2025-05-12
   authors:
-  - name:
-      given: "Deepali"
-      family: "Bidwai"
+  - name: Deepali Bidwai
+    email: bidwaideepali@gmail.com
+    corresponding: true
     affiliations:
-    - "Independent Researcher"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Alind"
-      family: "Jain"
+    - Independent Researcher
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Alind Jain
     affiliations:
-    - "independent researcher"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Puneet Kumar"
-      family: "Kollipara"
+    - Independent Researcher
+    roles: [Conceptualization, Project administration, Writing - review & editing]
+  - name: Puneet Kollipara
     affiliations:
-    - "Independent Researcher"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Daniel"
-      family: "Hagan"
+    - Independent Researcher
+    roles: [Conceptualization, Writing - review & editing]
+  - name: Daniel Hagan
     affiliations:
-    - "Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium"
-    # roles: from the CRediT sheet
+    - Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium
   - name:
-      given: "Kenny T. C. Lim Kam"
-      family: "Sian"
+      given: Kenny T. C.
+      family: Lim Kam Sian
+      literal: Kenny T. C. Lim Kam Sian
     affiliations:
-    - "School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China"
-    # roles: from the CRediT sheet
-  # keywords: none on the record; take them from the manuscript
+    - School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China
+  # keywords: none in the manuscript or on the record
   github: https://github.com/impact-scholars/bidwai-2025-humid-heatwaves-india
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/WbLv1eqZ-zQ?feature=shared
-  - file: "ISP2025-Humid-Mortality-India-code.zip"
+  - file: ISP2025-Humid-Mortality-India-code.zip
     title: Code
   options:
     youtube: https://youtu.be/WbLv1eqZ-zQ?feature=shared
