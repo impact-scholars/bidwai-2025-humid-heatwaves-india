@@ -6,6 +6,10 @@ acknowledgements: |
   We would like to express our sincere gratitude to our mentors; Daniel Hagen and Kenny T. C. Lim Kam Sian for their invaluable guidance and support throughout this study. Their expertise and encouragement were instrumental in shaping the direction of this work and overcoming various challenges. We are also grateful to our former colleague, Vincent Choi. We also extend our appreciation to the Impact Scholars Program for providing us with the resources and platform necessary to conduct this study and contribute to a deeper understanding of heatwave impacts in India.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126391>.
+:::
+
 ```{raw:typst}
 #set math.equation(numbering: none)
 ```
